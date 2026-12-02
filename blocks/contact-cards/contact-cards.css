@@ -1,0 +1,112 @@
+.contact-cards {
+  --cc-accent: var(--brand-color);
+  --cc-accent-dark: var(--brand-hover-color);
+  --cc-bg: #fff;
+  --cc-text: var(--text-color);
+  --cc-muted: var(--muted-color);
+}
+
+.contact-cards > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.contact-cards .contact-card {
+  background: var(--cc-bg);
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
+  border-top: 4px solid var(--cc-accent);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-cards .contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgb(0 0 0 / 14%);
+}
+
+/* Icon */
+.contact-cards .contact-card-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--cc-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-cards .contact-card-icon .icon,
+.contact-cards .contact-card-icon img {
+  width: 30px;
+  height: 30px;
+}
+
+.contact-cards .contact-card-icon picture img {
+  object-fit: contain;
+}
+
+/* Body */
+.contact-cards .contact-card-body p {
+  margin: 0 0 6px;
+  font-size: var(--body-font-size-s, 16px);
+  color: var(--cc-muted);
+  line-height: 1.5;
+}
+
+.contact-cards .contact-card-body .contact-card-title {
+  font-size: var(--heading-font-size-s, 20px);
+  font-weight: 700;
+  color: var(--cc-text);
+  margin-bottom: 12px;
+}
+
+.contact-cards .contact-card-body a {
+  color: var(--cc-accent);
+  font-weight: 600;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contact-cards .contact-card-body a:hover {
+  text-decoration: underline;
+}
+
+/* CTA link (e.g., Find a Store) */
+.contact-cards .contact-card-cta {
+  margin-top: 14px !important;
+}
+
+.contact-cards .contact-card-cta a {
+  display: inline-block;
+  padding: 8px 22px;
+  border-radius: 24px;
+  background: var(--cc-accent);
+  color: #fff;
+  font-size: 14px;
+}
+
+.contact-cards .contact-card-cta a:hover {
+  background: var(--cc-accent-dark);
+  text-decoration: none;
+}
+
+/* Tablet: 2 columns */
+@media (width >= 600px) {
+  .contact-cards > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop: 4 columns */
+@media (width >= 900px) {
+  .contact-cards > ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

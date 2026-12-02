@@ -1,0 +1,100 @@
+.product-description {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.product-description .product-description-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.product-description .product-description-image {
+  display: flex;
+  min-height: 360px;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #f8f4f3, #ebe5e4);
+}
+
+.product-description .product-description-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+  object-fit: contain;
+}
+
+.product-description .product-description-details {
+  padding: clamp(24px, 4vw, 48px);
+  border: 1px solid rgb(73 35 48 / 10%);
+  border-radius: 16px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgb(73 35 48 / 8%);
+}
+
+.product-description .product-description-category {
+  margin: 0 0 10px;
+  color: var(--brand-color);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.product-description .product-description-title {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.product-description .product-description-copy {
+  margin: 20px 0;
+  color: #5f5759;
+  font-size: var(--body-font-size-s);
+}
+
+.product-description .product-description-status,
+.product-description .product-description-add-status {
+  min-height: 1.5em;
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+
+.product-description .product-description-error {
+  color: #b00020;
+}
+
+.product-description .product-description-view-product:any-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 24px;
+  border-radius: 28px;
+  background-color: var(--brand-color);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product-description .product-description-view-product:hover {
+  background-color: var(--brand-hover-color);
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (width < 760px) {
+  .product-description .product-description-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .product-description .product-description-image {
+    min-height: 0;
+  }
+}

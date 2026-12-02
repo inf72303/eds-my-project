@@ -1,0 +1,203 @@
+.account-details {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.account-details .account-details-title {
+  margin: 0 0 24px;
+  font-size: var(--heading-font-size-l);
+}
+
+.account-details .account-details-orders-button {
+  min-height: 46px;
+  border: 0;
+  border-radius: 24px;
+  padding: 10px 24px;
+  background-color: var(--brand-color);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-details .account-details-orders-button:hover:not(:disabled) {
+  background-color: var(--brand-hover-color);
+}
+
+.account-details .account-details-orders-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.account-details .account-details-orders {
+  margin-top: 28px;
+}
+
+.account-details .account-details-orders[hidden] {
+  display: none;
+}
+
+.account-details .account-orders-list {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.account-details .account-order {
+  padding: 24px;
+  border: 1px solid rgb(73 35 48 / 10%);
+  border-radius: 14px;
+  background-color: #fff;
+  box-shadow: 0 4px 16px rgb(73 35 48 / 6%);
+}
+
+.account-details .account-order h2 {
+  margin: 0;
+  font-size: var(--heading-font-size-s);
+  overflow-wrap: anywhere;
+}
+
+.account-details .account-order-date {
+  margin: 8px 0 16px;
+  color: #71676a;
+  font-size: var(--body-font-size-xs);
+}
+
+.account-details .account-order-items {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.account-details .account-order-items li {
+  margin: 8px 0;
+}
+
+.account-details .account-order-total {
+  margin: 16px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #e8e1e3;
+  font-weight: 700;
+}
+
+.account-details .account-details-status {
+  margin: 0;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+.account-details .account-details-error {
+  color: #b00020;
+}
+
+.account-details button:focus-visible {
+  outline: 3px solid var(--brand-color);
+  outline-offset: 3px;
+}
+
+.account-details .account-details-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.account-details .account-details-tab {
+  border: 0;
+  border-bottom: 3px solid transparent;
+  padding: 12px 18px;
+  background: transparent;
+  color: var(--text-color);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-details .account-details-tab[aria-selected='true'] {
+  border-bottom-color: var(--brand-color);
+  color: var(--brand-color);
+}
+
+.account-details .account-details-panel {
+  padding-top: 24px;
+}
+
+.account-details .account-details-panel[hidden] {
+  display: none;
+}
+
+.account-details .account-wishlist-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.account-details .account-wishlist-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid rgb(73 35 48 / 10%);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.account-details .account-wishlist-item img {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.account-details .account-wishlist-item h2 {
+  margin: 0 0 8px;
+  font-size: var(--heading-font-size-xs);
+}
+
+.account-details .account-wishlist-actions {
+  grid-column: 2;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.account-details .account-wishlist-actions button {
+  border: 0;
+  background: transparent;
+  color: var(--brand-color);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.account-details .account-profile {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  max-width: 700px;
+  margin: 0;
+  padding: 24px;
+  border: 1px solid rgb(73 35 48 / 10%);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.account-details .account-profile dt {
+  font-weight: 700;
+}
+
+.account-details .account-profile dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (width < 700px) {
+  .account-details .account-wishlist-list {
+    grid-template-columns: 1fr;
+  }
+}
