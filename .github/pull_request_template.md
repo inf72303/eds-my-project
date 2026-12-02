@@ -4,4 +4,4 @@ Fix #<gh-issue-id>
 
 Test URLs:
 - Before: https://main--eds-my-project--inf72303.aem.live/
-- After: https://<branch>--eds-my-project--inf72303.aem.live/
+- After: https://eds-project-ashutosh--eds-my-project--inf72303.aem.live/
